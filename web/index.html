@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Gestor de Prioridade</title>
+    <link rel="stylesheet" href="styles.css"/>
+  </head>
+  <body>
+    <header>
+      <h1>Gestor de Prioridade</h1>
+      <p>Triagem de tickets com classificação de urgência (SLA)</p>
+    </header>
+
+    <main>
+      <section class="form-card">
+        <h2>Novo Ticket</h2>
+        <form id="ticketForm">
+          <label>Título <input type="text" id="titulo" required /></label>
+          <label>Descrição <textarea id="descricao" rows="4" required></textarea></label>
+          <label>Tipo de Cliente
+            <select id="tipo_cliente" required>
+              <option value="">Selecione...</option>
+              <option value="GRATUITO">GRATUITO</option>
+              <option value="BASICO">BÁSICO</option>
+              <option value="PREMIUM">PREMIUM</option>
+            </select>
+          </label>
+          <button type="submit">Criar Ticket</button>
+          <span id="msg" role="status"></span>
+        </form>
+      </section>
+
+      <section class="lists">
+        <div class="list-card">
+          <div class="list-head">
+            <h2>Fila Pendente</h2>
+            <button id="processar">Processar Fila Pendente</button>
+          </div>
+          <table id="pendentes">
+            <thead><tr><th>#</th><th>Título</th><th>Tipo</th><th>Status</th></tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+
+        <div class="list-card">
+          <h2>Fila Classificada</h2>
+          <table id="classificados">
+            <thead><tr><th>#</th><th>Título</th><th>Tipo</th><th>Urgência</th></tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <small>Desenvolvido por Lohane Borges 💜</small>
+    </footer>
+
+    <script src="main.js" type="module"></script>
+  </body>
+</html>

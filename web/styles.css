@@ -1,0 +1,51 @@
+:root {
+  --lilas: #7d5fff;
+  --lilas-2: #a29bfe;
+  --bg: #f7f7fb;
+  --text: #2d2d2d;
+  --ok: #2ecc71;
+  --err: #e74c3c;
+  --card: #ffffff;
+  --muted: #777;
+}
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, 'Helvetica Neue', Arial; background: var(--bg); color: var(--text); }
+header { padding: 24px; text-align: center; background: linear-gradient(90deg, var(--lilas), var(--lilas-2)); color: white; }
+h1 { margin: 0 0 6px; }
+main { max-width: 1100px; margin: 24px auto; padding: 0 16px; }
+.form-card, .list-card { background: var(--card); border-radius: 16px; padding: 16px; box-shadow: 0 6px 24px rgba(0,0,0,.06); }
+.form-card { margin-bottom: 24px; }
+label { display: block; margin: 8px 0; font-weight: 600; }
+input, textarea, select { width: 100%; padding: 10px 12px; border: 1px solid #e6e6ef; border-radius: 10px; outline: none; }
+button { background: var(--lilas); color: #fff; border: 0; padding: 10px 16px; border-radius: 12px; cursor: pointer; }
+button:hover { opacity: .95; }
+#msg { margin-left: 12px; font-size: 0.9rem; }
+.lists { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.list-head { display: flex; align-items: center; justify-content: space-between; }
+table { width: 100%; border-collapse: collapse; margin-top: 8px; }
+th, td { text-align: left; padding: 10px; border-bottom: 1px solid #eee; }
+tfoot, thead { background: #fafafa; }
+footer { text-align: center; color: var(--muted); padding: 24px; }
+@media (max-width: 900px) { .lists { grid-template-columns: 1fr; } }
+.status-ok { color: var(--ok); }
+.status-err { color: var(--err); }
+.status-ok {
+  color: #155724;
+  background-color: #d4edda;
+  border: 1px solid #c3e6cb;
+  padding: 8px 12px;
+  border-radius: 6px;
+  margin-top: 10px;
+  transition: opacity 0.3s;
+}
+
+.status-err {
+  color: #721c24;
+  background-color: #f8d7da;
+  border: 1px solid #f5c6cb;
+  padding: 8px 12px;
+  border-radius: 6px;
+  margin-top: 10px;
+  transition: opacity 0.3s;
+}
+
